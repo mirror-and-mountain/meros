@@ -9,6 +9,7 @@
         "mirror-and-mountain/meros-crm": "*@dev",
         "mirror-and-mountain/meros-blocks": "*@dev",
         "mirror-and-mountain/meros-email-connectors": "*@dev",
+        "mirror-and-mountain/meros-portal": "*@dev",
         "phpunit/phpunit": "^9.6",
         "yoast/phpunit-polyfills": "^3.1"
     },

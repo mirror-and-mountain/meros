@@ -13,7 +13,7 @@ services:
       timeout: 3s
       retries: 10
 
-  db:
+  wordpress-db:
     image: docker.io/mariadb:10.11
     container_name: ${THEME_SLUG:-meros-wp}_dev_db
     environment:
@@ -40,7 +40,7 @@ services:
     ports:
       - ${WP_PORT:-8000}:8080
     depends_on:
-      db:
+      wordpress-db:
         condition: service_healthy
       mailpit:
         condition: service_started
@@ -51,7 +51,7 @@ services:
     ports:
       - ${PHPMYADMIN_PORT:-9000}:80
     environment:
-      PMA_HOST: db
+      PMA_HOST: wordpress-db
 
   mailpit:
     image: docker.io/axllent/mailpit:latest

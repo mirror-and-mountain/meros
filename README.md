@@ -6,6 +6,12 @@ A block-based WordPress starter theme powered by Meros Framework and Foundations
 composer create-project mirror-and-mountain/meros <YourThemeName>
 ```
 
+The standalone Dev Container uses ServerSideUp PHP 8.4 with MariaDB. Its
+WordPress database service is named `wordpress-db`. When upgrading an existing
+project, update `DB_HOST` in `.devcontainer/.env` from `db` to `wordpress-db`
+and rebuild the Dev Container. Also update `DB_HOST` in any retained
+`wp-config.php`.
+
 ## Web server protection
 
 The theme's `.htaccess` blocks access to environment files, hidden files,

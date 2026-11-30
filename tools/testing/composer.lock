@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "da86f3bcb6863b5277d1322e6064ab19",
+    "content-hash": "5a90749964fc0db2734d7817c7cfb271",
     "packages": [],
     "packages-dev": [
         {
@@ -3140,7 +3140,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-blocks",
-                "reference": "76a05d63fd67379aabd8f7d9da5efef93cd17d58"
+                "reference": "644b2312252fa3fce0ce4431ce76e939204108f9"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
@@ -3195,7 +3195,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-crm",
-                "reference": "d25a1fed727ce01281ca2a9355edf10e95f80424"
+                "reference": "6a6dfce0542127997a475ed6a5a3e76b20fac9d9"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
@@ -3251,7 +3251,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-email-connectors",
-                "reference": "6de35ade6e1e6327fe699dabdbaf24dfc3bd990b"
+                "reference": "df3019210c9cf8c2caea09fca4b547b18f45000d"
             },
             "require": {
                 "mailchimp/marketing": "^3.0",
@@ -3309,7 +3309,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-foundations",
-                "reference": "4baac3ad01d69c26a6e9d305d71caccce786a9d6"
+                "reference": "cf3d69d3d39465f48a58ac93cca4a2a6453d5c6a"
             },
             "require": {
                 "illuminate/auth": "^13.44.1",
@@ -3383,7 +3383,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-framework",
-                "reference": "7e0b53ef5779b349571bdb3901cca0d8798e208f"
+                "reference": "4afabc93c7519996a73b0d0dd2e78bfde35fbbd0"
             },
             "require": {
                 "bacon/bacon-qr-code": "^3.0",
@@ -3434,6 +3434,60 @@
                 }
             ],
             "description": "A developer-friendly package for creating advanced Wordpress themes.",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "mirror-and-mountain/meros-portal",
+            "version": "1.x-dev",
+            "dist": {
+                "type": "path",
+                "url": "../../vendor/mirror-and-mountain/meros-portal",
+                "reference": "ba0e9b3e0cf246d85926e444f5757726c1bf83f0"
+            },
+            "require-dev": {
+                "illuminate/testing": "^13.0",
+                "mirror-and-mountain/meros-framework": "^1.0",
+                "phpunit/phpunit": "^9.6",
+                "yoast/phpunit-polyfills": "^3.1"
+            },
+            "type": "library",
+            "extra": {
+                "meros": {
+                    "provider": "MM\\Meros\\Portal\\ServiceProvider"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "MM\\Meros\\Portal\\": "src/",
+                    "MM\\Meros\\Portal\\App\\": "src/app/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "MM\\Meros\\Portal\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "@test:integration"
+                ],
+                "test:integration": [
+                    "phpunit -c phpunit.integration.xml"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "tmw-mm",
+                    "email": "toby@mirrorandmountain.com"
+                }
+            ],
+            "description": "Customer Portals for Meros-powered WordPress sites.",
             "transport-options": {
                 "symlink": true,
                 "relative": true
@@ -9098,7 +9152,8 @@
         "mirror-and-mountain/meros-crm": 20,
         "mirror-and-mountain/meros-email-connectors": 20,
         "mirror-and-mountain/meros-foundations": 20,
-        "mirror-and-mountain/meros-framework": 20
+        "mirror-and-mountain/meros-framework": 20,
+        "mirror-and-mountain/meros-portal": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,

@@ -9,5 +9,6 @@
         <testsuite name="CRM"><directory>../../vendor/mirror-and-mountain/meros-crm/tests/Integration</directory></testsuite>
         <testsuite name="Blocks"><directory>../../vendor/mirror-and-mountain/meros-blocks/tests/Integration</directory></testsuite>
         <testsuite name="EmailConnectors"><directory>../../vendor/mirror-and-mountain/meros-email-connectors/tests/Integration</directory></testsuite>
+        <testsuite name="Portal"><directory>../../vendor/mirror-and-mountain/meros-portal/tests/Integration</directory></testsuite>
     </testsuites>
 </phpunit>
