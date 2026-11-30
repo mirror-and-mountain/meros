@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d23116ba67db0ccef3f73dce89b8e3b3",
+    "content-hash": "69c4c40301c5016fb1e3df6f3838bc2d",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -3004,21 +3004,21 @@
         },
         {
             "name": "mirror-and-mountain/meros-blocks",
-            "version": "v1.1.0",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-blocks.git",
-                "reference": "76a05d63fd67379aabd8f7d9da5efef93cd17d58"
+                "reference": "5d9ed3999a5ec991bdc5bcea67d1fc31d9b70903"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-blocks/zipball/76a05d63fd67379aabd8f7d9da5efef93cd17d58",
-                "reference": "76a05d63fd67379aabd8f7d9da5efef93cd17d58",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-blocks/zipball/5d9ed3999a5ec991bdc5bcea67d1fc31d9b70903",
+                "reference": "5d9ed3999a5ec991bdc5bcea67d1fc31d9b70903",
                 "shasum": ""
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.2",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3048,28 +3048,28 @@
             "description": "A collection of blocks and editor features for Meros powered WordPress themes.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-blocks/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-blocks/tree/v1.1.0"
+                "source": "https://github.com/mirror-and-mountain/meros-blocks/tree/v1.2.0"
             },
-            "time": "2026-11-25T14:47:54+00:00",
-            "published-time": "2026-11-29T17:26:34+00:00"
+            "time": "2026-11-30T15:21:59+00:00",
+            "published-time": "2026-11-30T15:22:37+00:00"
         },
         {
             "name": "mirror-and-mountain/meros-crm",
-            "version": "v1.1.0",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-crm.git",
-                "reference": "d25a1fed727ce01281ca2a9355edf10e95f80424"
+                "reference": "8569155f833e73b92cc614798ba383bf26373ce6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-crm/zipball/d25a1fed727ce01281ca2a9355edf10e95f80424",
-                "reference": "d25a1fed727ce01281ca2a9355edf10e95f80424",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-crm/zipball/8569155f833e73b92cc614798ba383bf26373ce6",
+                "reference": "8569155f833e73b92cc614798ba383bf26373ce6",
                 "shasum": ""
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.2",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3100,23 +3100,23 @@
             "description": "CRM integrations package for Meros, currently Salesforce-focused.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-crm/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-crm/tree/v1.1.0"
+                "source": "https://github.com/mirror-and-mountain/meros-crm/tree/v1.2.0"
             },
-            "time": "2026-11-29T12:38:48+00:00",
-            "published-time": "2026-11-29T17:26:09+00:00"
+            "time": "2026-11-30T15:20:13+00:00",
+            "published-time": "2026-11-30T15:20:32+00:00"
         },
         {
             "name": "mirror-and-mountain/meros-email-connectors",
-            "version": "1.x-dev",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-email-connectors.git",
-                "reference": "6de35ade6e1e6327fe699dabdbaf24dfc3bd990b"
+                "reference": "1a774a3b079712513342c34742f47da1c6f42bcb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-email-connectors/zipball/6de35ade6e1e6327fe699dabdbaf24dfc3bd990b",
-                "reference": "6de35ade6e1e6327fe699dabdbaf24dfc3bd990b",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-email-connectors/zipball/1a774a3b079712513342c34742f47da1c6f42bcb",
+                "reference": "1a774a3b079712513342c34742f47da1c6f42bcb",
                 "shasum": ""
             },
             "require": {
@@ -3125,11 +3125,10 @@
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.2",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "meros": {
@@ -3155,23 +3154,23 @@
             "description": "A collection of email connectors for Meros powered WordPress themes.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-email-connectors/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-email-connectors/tree/1.x"
+                "source": "https://github.com/mirror-and-mountain/meros-email-connectors/tree/v1.2.0"
             },
-            "time": "2026-11-29T12:38:56+00:00",
-            "published-time": "2026-11-29T12:39:03+00:00"
+            "time": "2026-11-30T15:22:58+00:00",
+            "published-time": "2026-11-30T15:23:25+00:00"
         },
         {
             "name": "mirror-and-mountain/meros-foundations",
-            "version": "v1.1.1",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-foundations.git",
-                "reference": "4baac3ad01d69c26a6e9d305d71caccce786a9d6"
+                "reference": "cf3d69d3d39465f48a58ac93cca4a2a6453d5c6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-foundations/zipball/4baac3ad01d69c26a6e9d305d71caccce786a9d6",
-                "reference": "4baac3ad01d69c26a6e9d305d71caccce786a9d6",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-foundations/zipball/cf3d69d3d39465f48a58ac93cca4a2a6453d5c6a",
+                "reference": "cf3d69d3d39465f48a58ac93cca4a2a6453d5c6a",
                 "shasum": ""
             },
             "require": {
@@ -3214,7 +3213,8 @@
                     "src/helpers.php"
                 ],
                 "psr-4": {
-                    "MM\\Meros\\Foundations\\": "src/"
+                    "MM\\Meros\\Foundations\\": "src/",
+                    "MM\\Meros\\Foundations\\Testing\\": "src/testing/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -3224,29 +3224,29 @@
             "description": "A lean Laravel-in-WordPress integration layer for the Meros framework.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-foundations/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-foundations/tree/v1.1.1"
+                "source": "https://github.com/mirror-and-mountain/meros-foundations/tree/v1.2.0"
             },
-            "time": "2026-11-29T17:29:05+00:00",
-            "published-time": "2026-11-29T17:30:48+00:00"
+            "time": "2026-11-30T11:24:06+00:00",
+            "published-time": "2026-11-30T15:16:42+00:00"
         },
         {
             "name": "mirror-and-mountain/meros-framework",
-            "version": "v1.1.1",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-framework.git",
-                "reference": "dfdb4a47bf8edc6a1e6e4ff2afa8e412bf963dd3"
+                "reference": "8cf5e98a5ad0dca6f076702d365fd7b1a6513a85"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-framework/zipball/dfdb4a47bf8edc6a1e6e4ff2afa8e412bf963dd3",
-                "reference": "dfdb4a47bf8edc6a1e6e4ff2afa8e412bf963dd3",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-framework/zipball/8cf5e98a5ad0dca6f076702d365fd7b1a6513a85",
+                "reference": "8cf5e98a5ad0dca6f076702d365fd7b1a6513a85",
                 "shasum": ""
             },
             "require": {
                 "bacon/bacon-qr-code": "^3.0",
                 "ext-dom": "*",
-                "mirror-and-mountain/meros-foundations": "^1.1.1",
+                "mirror-and-mountain/meros-foundations": "^1.2.0",
                 "opis/json-schema": "^2.6",
                 "pragmarx/google2fa": "^9.0"
             },
@@ -3263,6 +3263,7 @@
                     "MM\\Meros\\Facades\\": "src/facades/",
                     "MM\\Meros\\Scripts\\": "src/scripts/",
                     "MM\\Meros\\Support\\": "src/support/",
+                    "MM\\Meros\\Testing\\": "src/testing/",
                     "MM\\Meros\\Services\\": "src/services/",
                     "MM\\Meros\\Contracts\\": "src/contracts/",
                     "MM\\Meros\\Registers\\": "src/registers/"
@@ -3281,28 +3282,28 @@
             "description": "A developer-friendly package for creating advanced Wordpress themes.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-framework/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-framework/tree/v1.1.1"
+                "source": "https://github.com/mirror-and-mountain/meros-framework/tree/v1.2.0"
             },
-            "time": "2026-11-29T17:31:37+00:00",
-            "published-time": "2026-11-29T17:31:57+00:00"
+            "time": "2026-11-30T15:18:30+00:00",
+            "published-time": "2026-11-30T15:18:51+00:00"
         },
         {
             "name": "mirror-and-mountain/meros-portal",
-            "version": "v1.1.0",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mirror-and-mountain/meros-portal.git",
-                "reference": "1466ceb42dba311d714a34116ad2a9c110ea9ff8"
+                "reference": "4e5520b8a483700bd264815910f475bb47e0fb77"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mirror-and-mountain/meros-portal/zipball/1466ceb42dba311d714a34116ad2a9c110ea9ff8",
-                "reference": "1466ceb42dba311d714a34116ad2a9c110ea9ff8",
+                "url": "https://api.github.com/repos/mirror-and-mountain/meros-portal/zipball/4e5520b8a483700bd264815910f475bb47e0fb77",
+                "reference": "4e5520b8a483700bd264815910f475bb47e0fb77",
                 "shasum": ""
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.2",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3331,10 +3332,10 @@
             "description": "Customer Portals for Meros-powered WordPress sites.",
             "support": {
                 "issues": "https://github.com/mirror-and-mountain/meros-portal/issues",
-                "source": "https://github.com/mirror-and-mountain/meros-portal/tree/v1.1.0"
+                "source": "https://github.com/mirror-and-mountain/meros-portal/tree/v1.2.0"
             },
-            "time": "2026-11-29T17:23:58+00:00",
-            "published-time": "2026-11-29T17:26:50+00:00"
+            "time": "2026-11-30T15:21:04+00:00",
+            "published-time": "2026-11-30T15:21:36+00:00"
         },
         {
             "name": "monolog/monolog",
