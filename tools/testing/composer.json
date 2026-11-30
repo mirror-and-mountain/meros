@@ -19,7 +19,7 @@
             "options": {
                 "symlink": true,
                 "versions": {
-                    "mirror-and-mountain/meros-foundations": "dev-main",
+                    "mirror-and-mountain/meros-foundations": "1.1.x-dev",
                     "mirror-and-mountain/meros-framework": "dev-main"
                 }
             }

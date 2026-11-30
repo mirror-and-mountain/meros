@@ -28,6 +28,22 @@ dependencies and restrict other non-public files at the server level.
 
 Detailed documentation is maintained in [meros-docs](https://github.com/mirror-and-mountain/meros-docs).
 
+## Testing before a pull request or deployment
+
+Run the project regression suites and applicable isolated registration checks:
+
+```sh
+bash .devcontainer/test.sh unit
+bash .devcontainer/test.sh integration
+wp meros:test settings --all --provider=theme
+```
+
+Use `wp meros:test postTypes --all --provider=theme` when your theme defines post
+types. Feature checks require the dedicated WordPress test environment variables;
+they do not use the live site's database. See the
+[testing workflow](https://github.com/mirror-and-mountain/meros-docs/blob/main/framework/testing/README.md)
+for setup, package scopes, CI and staging checks.
+
 ## License
 
 MIT. Published WordPress themes must also follow

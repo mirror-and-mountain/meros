@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ff9830c59ab5446a68382715f2f83184",
+    "content-hash": "da86f3bcb6863b5277d1322e6064ab19",
     "packages": [],
     "packages-dev": [
         {
@@ -3136,15 +3136,15 @@
         },
         {
             "name": "mirror-and-mountain/meros-blocks",
-            "version": "0.x-dev",
+            "version": "1.x-dev",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-blocks",
-                "reference": "6fa9a5936c376b7fc101bfb05c61fe7175e59afc"
+                "reference": "76a05d63fd67379aabd8f7d9da5efef93cd17d58"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "dev-main",
+                "mirror-and-mountain/meros-framework": "^1.0",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3191,15 +3191,15 @@
         },
         {
             "name": "mirror-and-mountain/meros-crm",
-            "version": "0.x-dev",
+            "version": "1.x-dev",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-crm",
-                "reference": "d011dbecb9b6633074ba48d66c7a4c91afb69e12"
+                "reference": "d25a1fed727ce01281ca2a9355edf10e95f80424"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "dev-main",
+                "mirror-and-mountain/meros-framework": "^1.0",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3247,11 +3247,11 @@
         },
         {
             "name": "mirror-and-mountain/meros-email-connectors",
-            "version": "0.x-dev",
+            "version": "1.x-dev",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-email-connectors",
-                "reference": "a0e93d7bafa8058d31cde623405203536894ebba"
+                "reference": "6de35ade6e1e6327fe699dabdbaf24dfc3bd990b"
             },
             "require": {
                 "mailchimp/marketing": "^3.0",
@@ -3259,7 +3259,7 @@
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "dev-main",
+                "mirror-and-mountain/meros-framework": "^1.0",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3305,49 +3305,50 @@
         },
         {
             "name": "mirror-and-mountain/meros-foundations",
-            "version": "dev-main",
+            "version": "1.1.x-dev",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-foundations",
-                "reference": "626ab5451ef4287378fa99115734530af660e7ab"
+                "reference": "4baac3ad01d69c26a6e9d305d71caccce786a9d6"
             },
             "require": {
-                "illuminate/auth": "^13.0",
-                "illuminate/bus": "^13.0",
-                "illuminate/cache": "^13.0",
-                "illuminate/config": "^13.0",
-                "illuminate/console": "^13.0",
-                "illuminate/container": "^13.0",
-                "illuminate/contracts": "^13.0",
-                "illuminate/cookie": "^13.0",
-                "illuminate/database": "^13.0",
-                "illuminate/encryption": "^13.0",
-                "illuminate/events": "^13.0",
-                "illuminate/filesystem": "^13.0",
-                "illuminate/hashing": "^13.0",
-                "illuminate/http": "^13.0",
-                "illuminate/log": "^13.0",
-                "illuminate/pipeline": "^13.0",
-                "illuminate/queue": "^13.0",
-                "illuminate/routing": "^13.0",
-                "illuminate/session": "^13.0",
-                "illuminate/support": "^13.0",
-                "illuminate/translation": "^13.0",
-                "illuminate/validation": "^13.0",
-                "illuminate/view": "^13.0",
-                "livewire/livewire": "^4.4.8",
+                "illuminate/auth": "^13.44.1",
+                "illuminate/bus": "^13.44.1",
+                "illuminate/cache": "^13.44.1",
+                "illuminate/config": "^13.44.1",
+                "illuminate/console": "^13.44.1",
+                "illuminate/container": "^13.44.1",
+                "illuminate/contracts": "^13.44.1",
+                "illuminate/cookie": "^13.44.1",
+                "illuminate/database": "^13.44.1",
+                "illuminate/encryption": "^13.44.1",
+                "illuminate/events": "^13.44.1",
+                "illuminate/filesystem": "^13.44.1",
+                "illuminate/hashing": "^13.44.1",
+                "illuminate/http": "^13.44.1",
+                "illuminate/log": "^13.44.1",
+                "illuminate/pipeline": "^13.44.1",
+                "illuminate/queue": "^13.44.1",
+                "illuminate/routing": "^13.44.1",
+                "illuminate/session": "^13.44.1",
+                "illuminate/support": "^13.44.1",
+                "illuminate/translation": "^13.44.1",
+                "illuminate/validation": "^13.44.1",
+                "illuminate/view": "^13.44.1",
+                "livewire/livewire": "^4.4.10",
                 "php": ">=8.3",
-                "symfony/uid": "^8.1.9",
-                "vlucas/phpdotenv": "^5.6"
+                "symfony/uid": "^8.2.0",
+                "vlucas/phpdotenv": "^5.8.1"
             },
             "require-dev": {
-                "illuminate/testing": "^13.0",
-                "phpunit/phpunit": "^9.6",
-                "yoast/phpunit-polyfills": "^3.1"
+                "illuminate/testing": "^13.44.1",
+                "phpunit/phpunit": "^9.6.39",
+                "yoast/phpunit-polyfills": "^3.1.2"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
+                    "MM\\Meros\\Foundations\\Testing\\": "src/testing/",
                     "MM\\Meros\\Foundations\\": "src/"
                 },
                 "files": [
@@ -3382,11 +3383,13 @@
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-framework",
-                "reference": "ccbe8c481883d48beb4a3367027a2a111b3cfadf"
+                "reference": "7e0b53ef5779b349571bdb3901cca0d8798e208f"
             },
             "require": {
                 "bacon/bacon-qr-code": "^3.0",
-                "mirror-and-mountain/meros-foundations": "dev-main",
+                "ext-dom": "*",
+                "mirror-and-mountain/meros-foundations": "^1.1.1",
+                "opis/json-schema": "^2.6",
                 "pragmarx/google2fa": "^9.0"
             },
             "require-dev": {
@@ -3397,6 +3400,7 @@
             "type": "library",
             "autoload": {
                 "psr-4": {
+                    "MM\\Meros\\Testing\\": "src/testing/",
                     "MM\\Meros\\": "src/",
                     "MM\\Meros\\App\\": "src/app/",
                     "MM\\Meros\\Contracts\\": "src/contracts/",
@@ -3854,6 +3858,199 @@
             ],
             "time": "2026-11-07T03:57:16+00:00",
             "published-time": "2026-11-07T04:01:24+00:00"
+        },
+        {
+            "name": "opis/json-schema",
+            "version": "2.6.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/json-schema.git",
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/json-schema/zipball/fa37275e1604aee00d2868a22c432302e4455751",
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "opis/string": "^2.1",
+                "opis/uri": "^1.0",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "ext-bcmath": "*",
+                "ext-intl": "*",
+                "phpunit/phpunit": "^9.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\JsonSchema\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                },
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                }
+            ],
+            "description": "Json Schema Validator for PHP",
+            "homepage": "https://opis.io/json-schema",
+            "keywords": [
+                "json",
+                "json-schema",
+                "schema",
+                "validation",
+                "validator"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/json-schema/issues",
+                "source": "https://github.com/opis/json-schema/tree/2.6.3"
+            },
+            "time": "2026-11-24T20:14:32+00:00",
+            "published-time": "2026-11-24T20:18:28+00:00"
+        },
+        {
+            "name": "opis/string",
+            "version": "2.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/string.git",
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/string/zipball/56523d2610f4bf77b7400644b4cadf578b157a11",
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11",
+                "shasum": ""
+            },
+            "require": {
+                "ext-iconv": "*",
+                "ext-json": "*",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\String\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                },
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                }
+            ],
+            "description": "Multibyte strings as objects",
+            "homepage": "https://opis.io/string",
+            "keywords": [
+                "multi-byte",
+                "opis",
+                "string",
+                "string manipulation",
+                "utf-8"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/string/issues",
+                "source": "https://github.com/opis/string/tree/2.2.0"
+            },
+            "time": "2026-11-24T21:41:01+00:00",
+            "published-time": "2026-11-24T21:46:44+00:00"
+        },
+        {
+            "name": "opis/uri",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/uri.git",
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/uri/zipball/d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
+                "shasum": ""
+            },
+            "require": {
+                "opis/string": "^2.0",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\Uri\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                },
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                }
+            ],
+            "description": "Build, parse and validate URIs and URI-templates",
+            "homepage": "https://opis.io",
+            "keywords": [
+                "URI Template",
+                "parse url",
+                "punycode",
+                "uri",
+                "uri components",
+                "url",
+                "validate uri"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/uri/issues",
+                "source": "https://github.com/opis/uri/tree/1.2.0"
+            },
+            "time": "2026-11-24T20:01:02+00:00",
+            "published-time": "2026-11-24T20:08:31+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
@@ -6333,16 +6530,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v8.1.12",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "20d14376137e111569de1f62ba4274731a9c9345"
+                "reference": "ea1860277087a43c75a02591d71a5a217682f494"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/20d14376137e111569de1f62ba4274731a9c9345",
-                "reference": "20d14376137e111569de1f62ba4274731a9c9345",
+                "url": "https://api.github.com/repos/symfony/console/zipball/ea1860277087a43c75a02591d71a5a217682f494",
+                "reference": "ea1860277087a43c75a02591d71a5a217682f494",
                 "shasum": ""
             },
             "require": {
@@ -6354,7 +6551,7 @@
                 "symfony/string": "^7.4.6|^8.0.6"
             },
             "conflict": {
-                "symfony/dependency-injection": "<8.1",
+                "symfony/dependency-injection": "<8.2",
                 "symfony/event-dispatcher": "<8.1"
             },
             "provide": {
@@ -6363,7 +6560,7 @@
             "require-dev": {
                 "psr/log": "^1|^2|^3",
                 "symfony/config": "^7.4|^8.0",
-                "symfony/dependency-injection": "^8.1",
+                "symfony/dependency-injection": "^8.2",
                 "symfony/event-dispatcher": "^8.1",
                 "symfony/filesystem": "^7.4|^8.0",
                 "symfony/http-foundation": "^7.4|^8.0",
@@ -6409,7 +6606,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v8.1.12"
+                "source": "https://github.com/symfony/console/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -6429,8 +6626,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T15:59:55+00:00",
-            "published-time": "2026-11-25T09:31:15+00:00"
+            "time": "2026-11-24T16:01:15+00:00",
+            "published-time": "2026-11-28T12:13:07+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -7943,90 +8140,6 @@
             "published-time": "2026-08-24T11:45:15+00:00"
         },
         {
-            "name": "symfony/polyfill-uuid",
-            "version": "v1.43.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/polyfill-uuid.git",
-                "reference": "b23ff8245cc5c4479ea2be3d0132d2e6dd433993"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-uuid/zipball/b23ff8245cc5c4479ea2be3d0132d2e6dd433993",
-                "reference": "b23ff8245cc5c4479ea2be3d0132d2e6dd433993",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=7.2"
-            },
-            "provide": {
-                "ext-uuid": "*"
-            },
-            "suggest": {
-                "ext-uuid": "For best performance"
-            },
-            "type": "library",
-            "extra": {
-                "thanks": {
-                    "url": "https://github.com/symfony/polyfill",
-                    "name": "symfony/polyfill"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "bootstrap.php"
-                ],
-                "psr-4": {
-                    "Symfony\\Polyfill\\Uuid\\": ""
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Grégoire Pineau",
-                    "email": "lyrixx@lyrixx.info"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Symfony polyfill for uuid functions",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "compatibility",
-                "polyfill",
-                "portable",
-                "uuid"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/polyfill-uuid/tree/v1.43.0"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-09-24T05:20:52+00:00",
-            "published-time": "2026-09-30T10:23:49+00:00"
-        },
-        {
             "name": "symfony/process",
             "version": "v8.1.12",
             "source": {
@@ -8531,24 +8644,30 @@
         },
         {
             "name": "symfony/uid",
-            "version": "v8.1.9",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/uid.git",
-                "reference": "cb487cf30380f0b0b090973bb9c0588193c06685"
+                "reference": "99e23541e3c9f3ef266be02ff7556671bbdd4544"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/uid/zipball/cb487cf30380f0b0b090973bb9c0588193c06685",
-                "reference": "cb487cf30380f0b0b090973bb9c0588193c06685",
+                "url": "https://api.github.com/repos/symfony/uid/zipball/99e23541e3c9f3ef266be02ff7556671bbdd4544",
+                "reference": "99e23541e3c9f3ef266be02ff7556671bbdd4544",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4.1",
-                "symfony/polyfill-uuid": "^1.15"
+                "php": ">=8.4.1"
+            },
+            "conflict": {
+                "symfony/console": "<8.2",
+                "symfony/dependency-injection": "<8.1"
             },
             "require-dev": {
-                "symfony/console": "^7.4|^8.0"
+                "symfony/config": "^7.4|^8.0",
+                "symfony/console": "^8.2",
+                "symfony/dependency-injection": "^8.1",
+                "symfony/http-kernel": "^7.4|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -8585,7 +8704,7 @@
                 "uuid"
             ],
             "support": {
-                "source": "https://github.com/symfony/uid/tree/v8.1.9"
+                "source": "https://github.com/symfony/uid/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -8605,8 +8724,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T14:32:04+00:00",
-            "published-time": "2026-10-14T06:48:53+00:00"
+            "time": "2026-10-22T16:53:57+00:00",
+            "published-time": "2026-11-28T12:13:01+00:00"
         },
         {
             "name": "symfony/var-dumper",
