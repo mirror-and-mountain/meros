@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "mirror-and-mountain/meros-framework": "^1.2.1",
+        "mirror-and-mountain/meros-framework": "^1.2.2",
         "mirror-and-mountain/meros-crm": "^1.2",
         "mirror-and-mountain/meros-blocks": "^1.2",
         "mirror-and-mountain/meros-email-connectors": "^1.2",
