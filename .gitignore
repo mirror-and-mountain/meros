@@ -1,6 +1,7 @@
 .DS_Store*
 /.devcontainer/keys/*
 /.devcontainer/tunnel/*
+/.devcontainer/.env
 !/.devcontainer/keys/.gitkeep
 !/.devcontainer/tunnel/.gitkeep
 /config/environments.php
