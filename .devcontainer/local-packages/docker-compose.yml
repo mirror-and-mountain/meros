@@ -1,0 +1,8 @@
+services:
+  wordpress:
+    volumes:
+      - type: bind
+        source: ${MEROS_CHECKOUTS_PATH:?Set MEROS_CHECKOUTS_PATH in .devcontainer/.env}
+        target: /workspaces/meros-checkouts
+        bind:
+          create_host_path: false

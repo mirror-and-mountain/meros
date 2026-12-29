@@ -6,6 +6,8 @@
 /config/environments.php
 /config/view.php
 /vendor/
+/.composer.devcontainer.json
+/.composer.devcontainer.lock
 /node_modules/
 /.env
 /.env.*

@@ -12,6 +12,35 @@ project, update `DB_HOST` in `.devcontainer/.env` from `db` to `wordpress-db`
 and rebuild the Dev Container. Also update `DB_HOST` in any retained
 `wp-config.php`.
 
+### Develop Meros packages from sibling checkouts
+
+Clone `meros-foundations` and `meros-framework` next to `meros`, and clone
+any other Meros packages you want to edit there too (`meros-blocks`, `meros-crm`,
+`meros-email-connectors`, `meros-portal`, etc.). Add the absolute path to their
+common parent to `.devcontainer/.env`:
+
+```dotenv
+MEROS_CHECKOUTS_PATH=/absolute/path/to/your/checkouts
+```
+
+In VS Code, choose **Dev Containers: Reopen in Container** and select
+**MEROS - Local Packages**. Stop the regular Meros container before switching
+configurations; they use the same service names and ports.
+
+The parent is mounted read-write at `/workspaces/meros-checkouts`, so use a
+directory whose contents you are comfortable exposing to the container. Open
+individual package folders from there in VS Code. Composer symlinks sibling
+checkouts for Meros packages listed in `composer.lock`, using their locked
+versions for dependency resolution. If an optional checkout is absent, Composer
+installs it normally; adding a checkout does not add a new Composer dependency.
+
+This configuration uses a separate vendor volume and ignored Composer manifest
+and lock files. It does not modify the host `vendor/` or the committed Composer
+files. After adding or removing checkouts, or changing their Composer metadata,
+rerun `sh .devcontainer/local-packages/setup.sh` inside the container. For
+autoload-only changes, run `COMPOSER=.composer.devcontainer.json composer dump-autoload`
+from the theme directory.
+
 ## Web server protection
 
 The theme's `.htaccess` blocks access to environment files, hidden files,
