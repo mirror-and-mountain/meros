@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5a90749964fc0db2734d7817c7cfb271",
+    "content-hash": "4c1f48a3281f6839dea0e0fd0e626389",
     "packages": [],
     "packages-dev": [
         {
@@ -3136,15 +3136,15 @@
         },
         {
             "name": "mirror-and-mountain/meros-blocks",
-            "version": "1.x-dev",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-blocks",
-                "reference": "644b2312252fa3fce0ce4431ce76e939204108f9"
+                "reference": "5d9ed3999a5ec991bdc5bcea67d1fc31d9b70903"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.0@beta",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3191,15 +3191,15 @@
         },
         {
             "name": "mirror-and-mountain/meros-crm",
-            "version": "1.x-dev",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-crm",
-                "reference": "6a6dfce0542127997a475ed6a5a3e76b20fac9d9"
+                "reference": "8569155f833e73b92cc614798ba383bf26373ce6"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.0@beta",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3247,11 +3247,11 @@
         },
         {
             "name": "mirror-and-mountain/meros-email-connectors",
-            "version": "1.x-dev",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-email-connectors",
-                "reference": "df3019210c9cf8c2caea09fca4b547b18f45000d"
+                "reference": "1a774a3b079712513342c34742f47da1c6f42bcb"
             },
             "require": {
                 "mailchimp/marketing": "^3.0",
@@ -3259,7 +3259,7 @@
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.0@beta",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -3305,7 +3305,7 @@
         },
         {
             "name": "mirror-and-mountain/meros-foundations",
-            "version": "1.1.x-dev",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-foundations",
@@ -3379,16 +3379,16 @@
         },
         {
             "name": "mirror-and-mountain/meros-framework",
-            "version": "dev-main",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-framework",
-                "reference": "4afabc93c7519996a73b0d0dd2e78bfde35fbbd0"
+                "reference": "2c1f9d0fa8074cffecde520403ba24b67dcd3f1a"
             },
             "require": {
                 "bacon/bacon-qr-code": "^3.0",
                 "ext-dom": "*",
-                "mirror-and-mountain/meros-foundations": "^1.1.1",
+                "mirror-and-mountain/meros-foundations": "^1.0@beta",
                 "opis/json-schema": "^2.6",
                 "pragmarx/google2fa": "^9.0"
             },
@@ -3441,15 +3441,15 @@
         },
         {
             "name": "mirror-and-mountain/meros-portal",
-            "version": "1.x-dev",
+            "version": "1.0.0-beta.1",
             "dist": {
                 "type": "path",
                 "url": "../../vendor/mirror-and-mountain/meros-portal",
-                "reference": "ba0e9b3e0cf246d85926e444f5757726c1bf83f0"
+                "reference": "4e5520b8a483700bd264815910f475bb47e0fb77"
             },
             "require-dev": {
                 "illuminate/testing": "^13.0",
-                "mirror-and-mountain/meros-framework": "^1.0",
+                "mirror-and-mountain/meros-framework": "^1.0@beta",
                 "phpunit/phpunit": "^9.6",
                 "yoast/phpunit-polyfills": "^3.1"
             },
@@ -9146,14 +9146,14 @@
         }
     ],
     "aliases": [],
-    "minimum-stability": "dev",
+    "minimum-stability": "beta",
     "stability-flags": {
-        "mirror-and-mountain/meros-blocks": 20,
-        "mirror-and-mountain/meros-crm": 20,
-        "mirror-and-mountain/meros-email-connectors": 20,
-        "mirror-and-mountain/meros-foundations": 20,
-        "mirror-and-mountain/meros-framework": 20,
-        "mirror-and-mountain/meros-portal": 20
+        "mirror-and-mountain/meros-blocks": 10,
+        "mirror-and-mountain/meros-crm": 10,
+        "mirror-and-mountain/meros-email-connectors": 10,
+        "mirror-and-mountain/meros-foundations": 10,
+        "mirror-and-mountain/meros-framework": 10,
+        "mirror-and-mountain/meros-portal": 10
     },
     "prefer-stable": true,
     "prefer-lowest": false,

@@ -17,11 +17,11 @@
         }
     ],
     "require": {
-        "mirror-and-mountain/meros-framework": "^1.2.4",
-        "mirror-and-mountain/meros-crm": "^1.2",
-        "mirror-and-mountain/meros-blocks": "^1.2",
-        "mirror-and-mountain/meros-email-connectors": "^1.2",
-        "mirror-and-mountain/meros-portal": "^1.2"
+        "mirror-and-mountain/meros-framework": "^1.0@beta",
+        "mirror-and-mountain/meros-crm": "^1.0@beta",
+        "mirror-and-mountain/meros-blocks": "^1.0@beta",
+        "mirror-and-mountain/meros-email-connectors": "^1.0@beta",
+        "mirror-and-mountain/meros-portal": "^1.0@beta"
     },
     "autoload": {
         "psr-4": {
@@ -36,6 +36,6 @@
             "MM\\Meros\\Scripts\\ComposerScripts::postAutoloadDump"
         ]
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "beta",
     "prefer-stable": true
 }

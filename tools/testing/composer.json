@@ -4,12 +4,12 @@
     "description": "Shared development-only test runner for the local Meros packages.",
     "require-dev": {
         "illuminate/testing": "^13.0",
-        "mirror-and-mountain/meros-foundations": "*@dev",
-        "mirror-and-mountain/meros-framework": "*@dev",
-        "mirror-and-mountain/meros-crm": "*@dev",
-        "mirror-and-mountain/meros-blocks": "*@dev",
-        "mirror-and-mountain/meros-email-connectors": "*@dev",
-        "mirror-and-mountain/meros-portal": "*@dev",
+        "mirror-and-mountain/meros-foundations": "^1.0@beta",
+        "mirror-and-mountain/meros-framework": "^1.0@beta",
+        "mirror-and-mountain/meros-crm": "^1.0@beta",
+        "mirror-and-mountain/meros-blocks": "^1.0@beta",
+        "mirror-and-mountain/meros-email-connectors": "^1.0@beta",
+        "mirror-and-mountain/meros-portal": "^1.0@beta",
         "phpunit/phpunit": "^9.6",
         "yoast/phpunit-polyfills": "^3.1"
     },
@@ -20,8 +20,12 @@
             "options": {
                 "symlink": true,
                 "versions": {
-                    "mirror-and-mountain/meros-foundations": "1.1.x-dev",
-                    "mirror-and-mountain/meros-framework": "dev-main"
+                    "mirror-and-mountain/meros-foundations": "1.0.0-beta.1",
+                    "mirror-and-mountain/meros-framework": "1.0.0-beta.1",
+                    "mirror-and-mountain/meros-crm": "1.0.0-beta.1",
+                    "mirror-and-mountain/meros-blocks": "1.0.0-beta.1",
+                    "mirror-and-mountain/meros-email-connectors": "1.0.0-beta.1",
+                    "mirror-and-mountain/meros-portal": "1.0.0-beta.1"
                 }
             }
         }
@@ -30,6 +34,6 @@
         "test": "phpunit -c phpunit.xml",
         "test:integration": "phpunit -c phpunit.integration.xml"
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "beta",
     "prefer-stable": true
 }

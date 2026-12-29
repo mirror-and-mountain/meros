@@ -41,6 +41,17 @@ rerun `sh .devcontainer/local-packages/setup.sh` inside the container. For
 autoload-only changes, run `COMPOSER=.composer.devcontainer.json composer dump-autoload`
 from the theme directory.
 
+### Beta release preparation
+
+Meros dependency constraints use `^1.0@beta`, with beta minimum stability and
+`prefer-stable` enabled. This accepts `v1.0.0-beta.1` and later compatible 1.x
+releases. The workspace test runner assigns local path packages a synthetic
+`1.0.0-beta.1` version; this does not create or publish Git tags.
+
+Existing lock files still reference the previous releases. Refresh them when
+the new beta releases are available on Packagist; do not expect a fresh remote
+dependency resolution to succeed during the tag reset.
+
 ## Web server protection
 
 The theme's `.htaccess` blocks access to environment files, hidden files,
