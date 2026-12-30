@@ -6,6 +6,19 @@ A block-based WordPress starter theme powered by Meros Framework and Foundations
 composer create-project mirror-and-mountain/meros <YourThemeName>
 ```
 
+From the project directory on your host, run the setup script before opening
+either Dev Container:
+
+```sh
+./.devcontainer/setup.sh
+```
+
+Answer **no** to copy the committed `.devcontainer/.env.example` as-is, or
+**yes** to customise its settings. Press Enter at a setting to keep the example
+value. The script asks before replacing an existing `.devcontainer/.env`, and
+does not rewrite the theme stylesheet or Dev Container JSON. If you change
+`WP_PORT`, set `SITE_URL` to the corresponding URL.
+
 The standalone Dev Container uses ServerSideUp PHP 8.4 with MariaDB. Its
 WordPress database service is named `wordpress-db`. When upgrading an existing
 project, update `DB_HOST` in `.devcontainer/.env` from `db` to `wordpress-db`
@@ -16,8 +29,9 @@ and rebuild the Dev Container. Also update `DB_HOST` in any retained
 
 Clone `meros-foundations` and `meros-framework` next to `meros`, and clone
 any other Meros packages you want to edit there too (`meros-blocks`, `meros-crm`,
-`meros-email-connectors`, `meros-portal`, etc.). Add the absolute path to their
-common parent to `.devcontainer/.env`:
+`meros-email-connectors`, `meros-portal`, etc.). When customising setup, enter
+the absolute path to their common parent for `MEROS_CHECKOUTS_PATH`, or set it
+later in `.devcontainer/.env`:
 
 ```dotenv
 MEROS_CHECKOUTS_PATH=/absolute/path/to/your/checkouts
